@@ -1,0 +1,1952 @@
+{
+ "products": [
+  {
+   "name": "Adobe Creative Cloud",
+   "category": "Subscription",
+   "price": 999,
+   "badge": "Best Seller",
+   "letter": "A",
+   "color1": "#e11d48",
+   "color2": "#7f1d1d",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 999
+    }
+   ],
+   "about_bn": "Photoshop, Illustrator, Premiere Pro, After Effects, Lightroom সহ Adobe-এর ২০+ ক্রিয়েটিভ অ্যাপ — ডিজাইন, ভিডিও ও ফটো এডিটিংয়ের সবকিছু এক জায়গায়।",
+   "points_bn": [
+    "Photoshop, Illustrator, InDesign",
+    "Premiere Pro ও After Effects দিয়ে ভিডিও এডিটিং",
+    "ক্লাউড স্টোরেজ ও Adobe Fonts",
+    "Windows ও Mac দুটোতেই ব্যবহারযোগ্য"
+   ],
+   "about_en": "20+ Adobe creative apps including Photoshop, Illustrator, Premiere Pro, After Effects and Lightroom — everything for design, video and photo editing in one place.",
+   "points_en": [
+    "Photoshop, Illustrator, InDesign",
+    "Video editing with Premiere Pro and After Effects",
+    "Cloud storage and Adobe Fonts",
+    "Works on both Windows and Mac"
+   ]
+  },
+  {
+   "name": "Office 365 Personal",
+   "category": "Microsoft Office",
+   "price": 1999,
+   "badge": "",
+   "letter": "O",
+   "color1": "#ea580c",
+   "color2": "#9a3412",
+   "image": "",
+   "plans": [
+    {
+     "label": "12 Months",
+     "price": 1999
+    }
+   ],
+   "about_bn": "Word, Excel, PowerPoint, Outlook-এর পূর্ণ সংস্করণ এবং ১ টিবি OneDrive ক্লাউড স্টোরেজ — পড়াশোনা ও অফিসের কাজের জন্য।",
+   "points_bn": [
+    "Word, Excel, PowerPoint, Outlook",
+    "১ টিবি OneDrive স্টোরেজ",
+    "সবসময় আপডেটেড সংস্করণ",
+    "পিসি, ম্যাক ও মোবাইলে চলে"
+   ],
+   "about_en": "Full versions of Word, Excel, PowerPoint and Outlook plus 1 TB of OneDrive cloud storage — for study and office work.",
+   "points_en": [
+    "Word, Excel, PowerPoint, Outlook",
+    "1 TB OneDrive storage",
+    "Always up-to-date versions",
+    "Works on PC, Mac and mobile"
+   ]
+  },
+  {
+   "name": "Zoom Pro",
+   "category": "Software & Productivity",
+   "price": 699,
+   "badge": "",
+   "letter": "Z",
+   "color1": "#2563eb",
+   "color2": "#1e3a8a",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 699
+    },
+    {
+     "label": "2 Months",
+     "price": 1399
+    }
+   ],
+   "about_bn": "Zoom Pro দিয়ে বড় ও লম্বা মিটিং, ক্লাসের জন্য আদর্শ। রেকর্ডিং ও অতিরিক্ত ফিচার সহ।",
+   "points_bn": [
+    "লম্বা সময়ের মিটিং",
+    "বেশি অংশগ্রহণকারী",
+    "মিটিং রেকর্ডিং",
+    "অনলাইন ক্লাস ও ওয়েবিনারের জন্য উপযোগী"
+   ],
+   "about_en": "Zoom Pro for long, large meetings and classes, with recording and extra features.",
+   "points_en": [
+    "Long-duration meetings",
+    "More participants",
+    "Meeting recording",
+    "Great for online classes and webinars"
+   ]
+  },
+  {
+   "name": "LinkedIn Premium",
+   "category": "Software & Productivity",
+   "price": 9999,
+   "badge": "",
+   "letter": "in",
+   "color1": "#0a66c2",
+   "color2": "#073b6e",
+   "image": "",
+   "plans": [
+    {
+     "label": "6 Months",
+     "price": 9999
+    },
+    {
+     "label": "12 Months",
+     "price": 17999
+    }
+   ],
+   "about_bn": "LinkedIn Premium দিয়ে ক্যারিয়ার ও নেটওয়ার্কিং আরও শক্তিশালী করুন। বিস্তারিত দামের জন্য WhatsApp-এ যোগাযোগ করুন।",
+   "points_bn": [
+    "কে প্রোফাইল দেখেছে তার ইনসাইট",
+    "InMail দিয়ে সরাসরি মেসেজ",
+    "জব ও স্যালারি ইনসাইট",
+    "ফ্রিল্যান্সার ও চাকরিপ্রার্থীদের জন্য উপযোগী"
+   ],
+   "about_en": "Strengthen your career and networking with LinkedIn Premium. Contact us on WhatsApp for pricing.",
+   "points_en": [
+    "Insights on who viewed your profile",
+    "Direct messaging with InMail",
+    "Job and salary insights",
+    "Useful for freelancers and job seekers"
+   ]
+  },
+  {
+   "name": "Windows 11 Pro",
+   "category": "Windows",
+   "price": 800,
+   "badge": "",
+   "letter": "W",
+   "color1": "#0ea5e9",
+   "color2": "#075985",
+   "image": "",
+   "plans": [
+    {
+     "label": "Lifetime",
+     "price": 800
+    }
+   ],
+   "about_bn": "Windows 11 Pro-এর লাইসেন্স কী দিয়ে আপনার পিসি অ্যাক্টিভেট করুন এবং Pro ফিচারগুলো ব্যবহার করুন।",
+   "points_bn": [
+    "লাইসেন্স কী দিয়ে অ্যাক্টিভেশন",
+    "BitLocker ডিস্ক এনক্রিপশন",
+    "Remote Desktop ও Hyper-V",
+    "আরও নিরাপদ ও দ্রুত পিসি অভিজ্ঞতা"
+   ],
+   "about_en": "Activate your PC with a Windows 11 Pro license key and use all Pro features.",
+   "points_en": [
+    "Activation with a license key",
+    "BitLocker disk encryption",
+    "Remote Desktop and Hyper-V",
+    "A safer, faster PC experience"
+   ]
+  },
+  {
+   "name": "Coursera Plus",
+   "category": "Subscription",
+   "price": 1350,
+   "badge": "👑 Exclusive",
+   "letter": "C",
+   "color1": "#2563eb",
+   "color2": "#172554",
+   "image": "",
+   "plans": [
+    {
+     "label": "6 Months",
+     "price": 1350
+    },
+    {
+     "label": "12 Months",
+     "price": 2150
+    }
+   ],
+   "about_bn": "Coursera Plus-এর মাধ্যমে হাজার হাজার কোর্স, প্রফেশনাল সার্টিফিকেট ও স্পেশালাইজেশনে অ্যাক্সেস পান।",
+   "points_bn": [
+    "বিশ্বের নামী বিশ্ববিদ্যালয় ও কোম্পানির কোর্স",
+    "সার্টিফিকেট অর্জনের সুযোগ",
+    "নিজের গতিতে শেখার স্বাধীনতা",
+    "স্কিল ডেভেলপমেন্টের জন্য আদর্শ"
+   ],
+   "about_en": "Get access to thousands of courses, professional certificates and specializations with Coursera Plus.",
+   "points_en": [
+    "Courses from top universities and companies",
+    "Chance to earn certificates",
+    "Learn at your own pace",
+    "Ideal for skill development"
+   ]
+  },
+  {
+   "name": "Gemini Pro",
+   "category": "Subscription",
+   "price": 699,
+   "badge": "⚡ Flash Deal",
+   "letter": "G",
+   "color1": "#8b5cf6",
+   "color2": "#4c1d95",
+   "image": "",
+   "plans": [
+    {
+     "label": "6 Months",
+     "price": 699
+    },
+    {
+     "label": "12 Months",
+     "price": 999
+    },
+    {
+     "label": "18 Months",
+     "price": 1200
+    }
+   ],
+   "about_bn": "Google-এর উন্নত AI অ্যাসিস্ট্যান্ট Gemini Pro — লেখা, রিসার্চ, কোডিং ও বিশ্লেষণে আপনার সহকারী।",
+   "points_bn": [
+    "উন্নত AI মডেলে অ্যাক্সেস",
+    "লম্বা ডকুমেন্ট ও ফাইল বিশ্লেষণ",
+    "Google অ্যাপের সাথে ইন্টিগ্রেশন",
+    "পড়াশোনা ও কাজ দুটোতেই কার্যকর"
+   ],
+   "about_en": "Google's advanced AI assistant, Gemini Pro — your helper for writing, research, coding and analysis.",
+   "points_en": [
+    "Access to advanced AI models",
+    "Analysis of long documents and files",
+    "Integration with Google apps",
+    "Useful for both study and work"
+   ]
+  },
+  {
+   "name": "Google Drive Storage",
+   "category": "Subscription",
+   "price": 1500,
+   "badge": "",
+   "letter": "▲",
+   "color1": "#16a34a",
+   "color2": "#14532d",
+   "image": "",
+   "plans": [],
+   "about_bn": "Google Drive-এ বাড়তি স্টোরেজ — ফটো, ডকুমেন্ট ও ব্যাকআপ নিশ্চিন্তে রাখুন।",
+   "points_bn": [
+    "Drive, Gmail ও Photos জুড়ে শেয়ার্ড স্টোরেজ",
+    "যেকোনো ডিভাইস থেকে অ্যাক্সেস",
+    "অটো ব্যাকআপ",
+    "সহজে ফাইল শেয়ার"
+   ],
+   "about_en": "Extra storage on Google Drive — keep your photos, documents and backups safe.",
+   "points_en": [
+    "Shared storage across Drive, Gmail and Photos",
+    "Access from any device",
+    "Automatic backup",
+    "Easy file sharing"
+   ]
+  },
+  {
+   "name": "Claude AI",
+   "category": "Subscription",
+   "price": 2850,
+   "badge": "🎁 Special Offer",
+   "letter": "✳",
+   "color1": "#d97757",
+   "color2": "#7c2d12",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 2850
+    },
+    {
+     "label": "2 Months",
+     "price": 5550
+    }
+   ],
+   "about_bn": "Anthropic-এর AI অ্যাসিস্ট্যান্ট Claude — লেখালেখি, কোডিং, বিশ্লেষণ ও দৈনন্দিন কাজে সহায়ক, বেশি ব্যবহারের সীমা সহ।",
+   "points_bn": [
+    "লেখা, সারাংশ ও অনুবাদ",
+    "কোডিংয়ে সাহায্য",
+    "ডকুমেন্ট ও ছবি বিশ্লেষণ",
+    "ফ্রি প্ল্যানের চেয়ে বেশি ব্যবহারের সীমা"
+   ],
+   "about_en": "Claude, Anthropic's AI assistant — helps with writing, coding, analysis and everyday tasks, with higher usage limits.",
+   "points_en": [
+    "Writing, summaries and translation",
+    "Help with coding",
+    "Document and image analysis",
+    "Higher usage limits than the free plan"
+   ]
+  },
+  {
+   "name": "Google Meet 500 Participants",
+   "category": "Subscription",
+   "price": 999,
+   "badge": "",
+   "letter": "M",
+   "color1": "#059669",
+   "color2": "#064e3b",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 999
+    },
+    {
+     "label": "2 Months",
+     "price": 1898
+    },
+    {
+     "label": "3 Months",
+     "price": 2500
+    }
+   ],
+   "about_bn": "Google Meet-এ বড় মিটিং ও ইভেন্ট আয়োজন করুন, ৫০০ জন পর্যন্ত অংশগ্রহণকারী নিয়ে।",
+   "points_bn": [
+    "৫০০ জন পর্যন্ত অংশগ্রহণকারী",
+    "মিটিং রেকর্ডিং",
+    "ওয়েবিনার ও ক্লাসের জন্য উপযোগী",
+    "ব্রাউজার থেকেই জয়েন"
+   ],
+   "about_en": "Host large meetings and events on Google Meet with up to 500 participants.",
+   "points_en": [
+    "Up to 500 participants",
+    "Meeting recording",
+    "Great for webinars and classes",
+    "Join right from the browser"
+   ]
+  },
+  {
+   "name": "CapCut Pro",
+   "category": "Subscription",
+   "price": 299,
+   "badge": "🥇 Editor’s Choice",
+   "letter": "✂",
+   "color1": "#374151",
+   "color2": "#030712",
+   "image": "",
+   "plans": [
+    {
+     "label": "Shared · 1 Month",
+     "price": 299
+    },
+    {
+     "label": "Private · 1 Month",
+     "price": 699
+    }
+   ],
+   "about_bn": "CapCut Pro দিয়ে প্রিমিয়াম ইফেক্ট, ফিল্টার ও টুলস ব্যবহার করে সুন্দর ভিডিও বানান।",
+   "points_bn": [
+    "প্রিমিয়াম ইফেক্ট ও ট্রানজিশন",
+    "উন্নত এডিটিং টুলস",
+    "রিলস, শর্টস ও টিকটকের জন্য আদর্শ",
+    "Android ও iPhone-এ ব্যবহারযোগ্য",
+    "শেয়ার্ড বা প্রাইভেট অ্যাকাউন্ট — পছন্দমতো বেছে নিন"
+   ],
+   "about_en": "Make beautiful videos with CapCut Pro's premium effects, filters and tools.",
+   "points_en": [
+    "Premium effects and transitions",
+    "Advanced editing tools",
+    "Ideal for Reels, Shorts and TikTok",
+    "Works on Android and iPhone",
+    "Shared or Private account — choose the one you want"
+   ]
+  },
+  {
+   "name": "ChatGPT Plus",
+   "category": "AI & Education",
+   "price": 399,
+   "badge": "🎁 Special Offer",
+   "letter": "◎",
+   "color1": "#10a37f",
+   "color2": "#064e3b",
+   "image": "",
+   "plans": [
+    {
+     "label": "Shared · 1 Month",
+     "price": 399
+    },
+    {
+     "label": "Shared · 2 Months",
+     "price": 799
+    },
+    {
+     "label": "Private · 1 Month",
+     "price": 3499
+    }
+   ],
+   "about_bn": "OpenAI-এর ChatGPT Plus — দ্রুত উত্তর, উন্নত মডেল, ফাইল ও ছবি বিশ্লেষণসহ আপনার ব্যক্তিগত AI সহকারী।",
+   "points_bn": [
+    "উন্নত মডেলে অ্যাক্সেস",
+    "ছবি তৈরি ও ফাইল আপলোড",
+    "ব্যস্ত সময়েও দ্রুত রেসপন্স",
+    "পড়াশোনা, লেখা ও কোডিংয়ে কার্যকর",
+    "শেয়ার্ড অ্যাকাউন্টে ১ বা ২ মাসের প্ল্যান"
+   ],
+   "about_en": "OpenAI's ChatGPT Plus — your personal AI assistant with fast replies, advanced models, and file and image analysis.",
+   "points_en": [
+    "Access to advanced models",
+    "Image creation and file uploads",
+    "Fast responses even at busy times",
+    "Effective for study, writing and coding",
+    "Shared account plans for 1 or 2 months"
+   ]
+  },
+  {
+   "name": "Netflix 4K",
+   "category": "Streaming",
+   "price": 280,
+   "badge": "📺 4K Ultra HD",
+   "letter": "N",
+   "color1": "#e50914",
+   "color2": "#7f0a0e",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 280
+    },
+    {
+     "label": "2 Months",
+     "price": 550
+    },
+    {
+     "label": "3 Months",
+     "price": 810
+    },
+    {
+     "label": "6 Months",
+     "price": 1590
+    },
+    {
+     "label": "12 Months",
+     "price": 3050
+    }
+   ],
+   "about_bn": "Netflix 4K (Ultra HD) — সিনেমা, সিরিজ ও ডকুমেন্টারি সেরা কোয়ালিটিতে দেখুন। আপনার পছন্দের প্ল্যান বেছে নিন।",
+   "points_bn": [
+    "4K Ultra HD কোয়ালিটি",
+    "সিনেমা, সিরিজ, ডকুমেন্টারি ও কিডস কনটেন্ট",
+    "মোবাইল, ট্যাব, ল্যাপটপ ও টিভিতে দেখা যায়",
+    "Full Time Support"
+   ],
+   "about_en": "Netflix 4K (Ultra HD) — watch movies, series and documentaries in the best quality. Choose the plan you like.",
+   "points_en": [
+    "4K Ultra HD quality",
+    "Movies, series, documentaries and kids content",
+    "Watch on mobile, tablet, laptop and TV",
+    "Full-time support"
+   ]
+  },
+  {
+   "name": "Prime Video",
+   "category": "Streaming",
+   "price": 150,
+   "badge": "🎬 Prime Pick",
+   "letter": "▶",
+   "color1": "#00a8e1",
+   "color2": "#0b3b5c",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 150
+    },
+    {
+     "label": "3 Months",
+     "price": 380
+    },
+    {
+     "label": "6 Months",
+     "price": 670
+    },
+    {
+     "label": "12 Months",
+     "price": 1050
+    }
+   ],
+   "about_bn": "Amazon Prime Video — সিনেমা, ওরিজিনাল সিরিজ ও ডকুমেন্টারি দেখুন পছন্দের যেকোনো ডিভাইসে। আপনার সুবিধামতো প্ল্যান বেছে নিন।",
+   "points_bn": [
+    "সিনেমা, ওরিজিনাল সিরিজ ও ডকুমেন্টারি",
+    "মোবাইল, ট্যাব, ল্যাপটপ ও টিভিতে দেখা যায়",
+    "যেকোনো সমস্যায় সাপোর্ট পাবেন",
+    "১ থেকে ১২ মাসের প্ল্যান"
+   ],
+   "about_en": "Amazon Prime Video — watch movies, original series and documentaries on any device. Choose a plan that suits you.",
+   "points_en": [
+    "Movies, original series and documentaries",
+    "Watch on mobile, tablet, laptop and TV",
+    "Support for any problem",
+    "Plans from 1 to 12 months"
+   ]
+  },
+  {
+   "name": "YouTube Premium",
+   "category": "Streaming",
+   "price": 180,
+   "badge": "👤 Personal Account",
+   "letter": "▶",
+   "color1": "#ff0000",
+   "color2": "#7a0000",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 180
+    },
+    {
+     "label": "3 Months",
+     "price": 550
+    },
+    {
+     "label": "6 Months",
+     "price": 1050
+    },
+    {
+     "label": "12 Months",
+     "price": 1950
+    }
+   ],
+   "about_bn": "YouTube Premium — বিজ্ঞাপনমুক্ত ভিডিও ও YouTube Music উপভোগ করুন, ব্যক্তিগত (Personal) অ্যাকাউন্টে। আপনার পছন্দের প্ল্যান বেছে নিন।",
+   "points_bn": [
+    "Personal Account",
+    "বিজ্ঞাপন ছাড়া ভিডিও দেখা",
+    "ব্যাকগ্রাউন্ড প্লে ও YouTube Music",
+    "যেকোনো সমস্যায় সাপোর্ট পাবেন"
+   ],
+   "about_en": "YouTube Premium — enjoy ad-free videos and YouTube Music on a personal account. Choose the plan you like.",
+   "points_en": [
+    "Personal account",
+    "Ad-free video",
+    "Background play and YouTube Music",
+    "Support for any problem"
+   ]
+  },
+  {
+   "name": "Spotify Premium",
+   "category": "Streaming",
+   "price": 180,
+   "badge": "🎧 Personal Account",
+   "letter": "S",
+   "color1": "#1ed760",
+   "color2": "#0b4d26",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 180
+    },
+    {
+     "label": "3 Months",
+     "price": 540
+    },
+    {
+     "label": "6 Months",
+     "price": 990
+    },
+    {
+     "label": "12 Months",
+     "price": 1850
+    }
+   ],
+   "about_bn": "Spotify Premium — বিজ্ঞাপনবিহীন গান শুনুন নিজের পছন্দের প্লেলিস্টে, ব্যক্তিগত (Personal) অ্যাকাউন্টে। আপনার পছন্দের প্ল্যান বেছে নিন।",
+   "points_bn": [
+    "Personal Account",
+    "বিজ্ঞাপন ছাড়া গান শোনা",
+    "অফলাইন ডাউনলোড ও স্কিপ করার সুবিধা",
+    "যেকোনো সমস্যায় সাপোর্ট পাবেন"
+   ],
+   "about_en": "Spotify Premium — listen to ad-free music on your own playlists with a personal account. Choose the plan you like.",
+   "points_en": [
+    "Personal account",
+    "Ad-free music",
+    "Offline downloads and skips",
+    "Support for any problem"
+   ]
+  },
+  {
+   "name": "Netflix + Amazon Prime Combo",
+   "category": "Streaming",
+   "price": 380,
+   "badge": "🔥 Combo Deal",
+   "letter": "+",
+   "color1": "#e50914",
+   "color2": "#00a8e1",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 380
+    },
+    {
+     "label": "2 Months",
+     "price": 750
+    },
+    {
+     "label": "3 Months",
+     "price": 1150
+    },
+    {
+     "label": "6 Months",
+     "price": 2250
+    },
+    {
+     "label": "12 Months",
+     "price": 4299
+    }
+   ],
+   "about_bn": "Netflix + Amazon Prime কম্বো — দুটো সারা স্ট্রিমিং সার্ভিস এক প্যাকেজে, 4K কোয়ালিটিতে। আপনার সুবিধামতো প্ল্যান বেছে নিন।",
+   "points_bn": [
+    "Netflix ও Amazon Prime Video একসাথে",
+    "4K Video Quality",
+    "মোবাইল, ট্যাব, ল্যাপটপ ও টিভিতে দেখা যায়ে",
+    "যেকোনো সমস্যায় সাপোর্ট পাবেন"
+   ],
+   "about_en": "Netflix + Amazon Prime combo — two top streaming services in one package, in 4K quality. Choose the plan that suits you.",
+   "points_en": [
+    "Netflix and Amazon Prime Video together",
+    "4K video quality",
+    "Watch on mobile, tablet, laptop and TV",
+    "Support for any problem"
+   ]
+  },
+  {
+   "name": "Disney+ Hotstar",
+   "category": "Streaming",
+   "price": 499,
+   "badge": "🎬 Premium",
+   "letter": "D+",
+   "color1": "#0b2a6f",
+   "color2": "#030b24",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 499
+    }
+   ],
+   "about_bn": "Disney+ Hotstar — সিনেমা, সিরিজ, কার্টুন ও লাইভ স্পোর্টস এক জায়গায় উপভোগ করুন।",
+   "points_bn": [
+    "সিনেমা, সিরিজ ও কিডস কনটেন্ট",
+    "মোবাইল, ট্যাব ও টিভিতে দেখা যায়",
+    "যেকোনো সমস্যায় সাপোর্ট পাবেন",
+    "সুবিধামতো প্ল্যান"
+   ],
+   "about_en": "Disney+ Hotstar — enjoy movies, series, cartoons and live sports in one place.",
+   "points_en": [
+    "Movies, series and kids content",
+    "Watch on mobile, tablet and TV",
+    "Support for any problem",
+    "Plans to suit you"
+   ]
+  },
+  {
+   "name": "Perplexity Pro",
+   "category": "AI & Education",
+   "price": 349,
+   "badge": "🔥 Hot",
+   "letter": "P",
+   "color1": "#20808d",
+   "color2": "#0b3b42",
+   "image": "",
+   "plans": [
+    {
+     "label": "Shared · 1 Month",
+     "price": 349
+    }
+   ],
+   "about_bn": "Perplexity Pro — রিসার্চ ও প্রশ্নোত্তরের জন্য AI সার্চ ইঞ্জিন, উৎসসহ উত্তর দেয়।",
+   "points_bn": [
+    "উৎসসহ দ্রুত উত্তর",
+    "উন্নত AI মডেলে অ্যাক্সেস",
+    "ফাইল আপলোড ও বিশ্লেষণ",
+    "পড়াশোনা ও গবেষণায় কার্যকর",
+    "আরও প্ল্যান আছে — দামের জন্য WhatsApp-এ জিজ্ঞেস করুন"
+   ],
+   "about_en": "Perplexity Pro — an AI search engine for research and Q&A that answers with sources.",
+   "points_en": [
+    "Fast answers with sources",
+    "Access to advanced AI models",
+    "File upload and analysis",
+    "Useful for study and research",
+    "More plans are available — ask us on WhatsApp for prices"
+   ]
+  },
+  {
+   "name": "Microsoft Copilot Pro",
+   "category": "AI & Education",
+   "price": 1499,
+   "badge": "",
+   "letter": "✦",
+   "color1": "#2563eb",
+   "color2": "#4c1d95",
+   "image": "",
+   "plans": [],
+   "about_bn": "Microsoft Copilot Pro — Word, Excel ও PowerPoint-এ AI সহায়তা পান।",
+   "points_bn": [
+    "অফিস অ্যাপে AI সহায়তা",
+    "লেখা ও সারাংশ তৈরি",
+    "ডেটা বিশ্লেষণে সাহায্য",
+    "উন্নত AI মডেলে অ্যাক্সেস"
+   ],
+   "about_en": "Microsoft Copilot Pro — get AI help inside Word, Excel and PowerPoint.",
+   "points_en": [
+    "AI help in Office apps",
+    "Drafting and summarizing",
+    "Help with data analysis",
+    "Access to advanced AI models"
+   ]
+  },
+  {
+   "name": "Midjourney",
+   "category": "AI & Education",
+   "price": 1799,
+   "badge": "",
+   "letter": "⛵",
+   "color1": "#111827",
+   "color2": "#4b5563",
+   "image": "",
+   "plans": [],
+   "about_bn": "Midjourney — টেক্সট লিখে অসাধারণ AI ছবি ও আর্টওয়ার্ক তৈরি করুন।",
+   "points_bn": [
+    "টেক্সট থেকে ছবি তৈরি",
+    "উচ্চ মানের আর্টওয়ার্ক",
+    "ডিজাইন ও কনটেন্টের জন্য আদর্শ",
+    "দ্রুত জেনারেশন"
+   ],
+   "about_en": "Midjourney — create stunning AI images and artwork by typing text.",
+   "points_en": [
+    "Text-to-image generation",
+    "High-quality artwork",
+    "Ideal for design and content",
+    "Fast generation"
+   ]
+  },
+  {
+   "name": "Grammarly Premium",
+   "category": "AI & Education",
+   "price": 299,
+   "badge": "",
+   "letter": "G",
+   "color1": "#15a06b",
+   "color2": "#065f46",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 299
+    }
+   ],
+   "about_bn": "Grammarly Premium — ইংরেজি লেখার ভুল ঠিক করুন এবং লেখা আরও স্পষ্ট ও পেশাদার করুন।",
+   "points_bn": [
+    "গ্রামার ও বানান সংশোধন",
+    "টোন ও স্টাইল সাজেশন",
+    "প্ল্যাজিয়ারিজম চেক",
+    "ব্রাউজার ও ডকুমেন্টে ব্যবহারযোগ্য"
+   ],
+   "about_en": "Grammarly Premium — fix English writing mistakes and make your writing clearer and more professional.",
+   "points_en": [
+    "Grammar and spelling correction",
+    "Tone and style suggestions",
+    "Plagiarism check",
+    "Works in browsers and documents"
+   ]
+  },
+  {
+   "name": "QuillBot Premium",
+   "category": "AI & Education",
+   "price": 199,
+   "badge": "",
+   "letter": "Q",
+   "color1": "#3d9a50",
+   "color2": "#14532d",
+   "image": "",
+   "plans": [
+    {
+     "label": "Starting plan",
+     "price": 199
+    }
+   ],
+   "about_bn": "QuillBot Premium — প্যারাফ্রেজ, সারাংশ ও গ্রামার চেকের জন্য লেখার সহকারী।",
+   "points_bn": [
+    "প্যারাফ্রেজিং টুল",
+    "সারাংশ তৈরি",
+    "গ্রামার চেকার",
+    "শিক্ষার্থী ও লেখকদের জন্য উপযোগী",
+    "আরও প্ল্যান আছে — দামের জন্য WhatsApp-এ জিজ্ঞেস করুন"
+   ],
+   "about_en": "QuillBot Premium — a writing assistant for paraphrasing, summarizing and grammar checking.",
+   "points_en": [
+    "Paraphrasing tool",
+    "Summary generation",
+    "Grammar checker",
+    "Great for students and writers",
+    "More plans are available — ask us on WhatsApp for prices"
+   ]
+  },
+  {
+   "name": "Duolingo Super",
+   "category": "AI & Education",
+   "price": 599,
+   "badge": "",
+   "letter": "D",
+   "color1": "#58cc02",
+   "color2": "#2f7d00",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 599
+    },
+    {
+     "label": "6 Months",
+     "price": 999
+    },
+    {
+     "label": "12 Months",
+     "price": 1399
+    }
+   ],
+   "about_bn": "Duolingo Super — বিজ্ঞাপন ছাড়া নতুন ভাষা শিখুন, আনলিমিটেড হার্টসহ।",
+   "points_bn": [
+    "বিজ্ঞাপনমুক্ত শেখা",
+    "আনলিমিটেড হার্ট",
+    "অফলাইন লেসন",
+    "ইংরেজিসহ অনেক ভাষা"
+   ],
+   "about_en": "Duolingo Super — learn new languages without ads, with unlimited hearts.",
+   "points_en": [
+    "Ad-free learning",
+    "Unlimited hearts",
+    "Offline lessons",
+    "English and many other languages"
+   ]
+  },
+  {
+   "name": "Telegram Premium",
+   "category": "Software & Productivity",
+   "price": 650,
+   "badge": "",
+   "letter": "✈",
+   "color1": "#229ed9",
+   "color2": "#0b4f73",
+   "image": "",
+   "plans": [],
+   "about_bn": "Telegram Premium — বড় ফাইল আপলোড, বেশি ফিচার ও এক্সক্লুসিভ সুবিধা পান।",
+   "points_bn": [
+    "বড় ফাইল আপলোড",
+    "দ্রুত ডাউনলোড",
+    "এক্সক্লুসিভ স্টিকার ও রিঅ্যাকশন",
+    "বিজ্ঞাপন কম"
+   ],
+   "about_en": "Telegram Premium — larger file uploads, more features and exclusive perks.",
+   "points_en": [
+    "Larger file uploads",
+    "Faster downloads",
+    "Exclusive stickers and reactions",
+    "Fewer ads"
+   ]
+  },
+  {
+   "name": "Notion Plus",
+   "category": "Software & Productivity",
+   "price": 799,
+   "badge": "",
+   "letter": "N",
+   "color1": "#111827",
+   "color2": "#374151",
+   "image": "",
+   "plans": [],
+   "about_bn": "Notion Plus — নোট, টাস্ক ও প্রজেক্ট এক জায়গায় গুছিয়ে রাখুন।",
+   "points_bn": [
+    "আনলিমিটেড ব্লক ও ফাইল",
+    "টিমের সাথে কাজ",
+    "টাস্ক ও ডাটাবেজ",
+    "সব ডিভাইসে সিঙ্ক"
+   ],
+   "about_en": "Notion Plus — keep your notes, tasks and projects organized in one place.",
+   "points_en": [
+    "Unlimited blocks and files",
+    "Teamwork",
+    "Tasks and databases",
+    "Syncs across all devices"
+   ]
+  },
+  {
+   "name": "Canva Pro",
+   "category": "Design & Creative",
+   "price": 199,
+   "badge": "🥇 Editor’s Choice",
+   "letter": "C",
+   "color1": "#00c4cc",
+   "color2": "#7d2ae8",
+   "image": "",
+   "plans": [
+    {
+     "label": "Starting plan",
+     "price": 199
+    }
+   ],
+   "about_bn": "Canva Pro — প্রিমিয়াম টেমপ্লেট ও টুলস দিয়ে সহজে সুন্দর ডিজাইন বানান।",
+   "points_bn": [
+    "প্রিমিয়াম টেমপ্লেট ও ফটো",
+    "ব্যাকগ্রাউন্ড রিমুভার",
+    "ব্র্যান্ড কিট",
+    "সোশ্যাল মিডিয়া ও প্রেজেন্টেশনের জন্য আদর্শ",
+    "আরও প্ল্যান আছে — দামের জন্য WhatsApp-এ জিজ্ঞেস করুন"
+   ],
+   "about_en": "Canva Pro — create beautiful designs easily with premium templates and tools.",
+   "points_en": [
+    "Premium templates and photos",
+    "Background remover",
+    "Brand kit",
+    "Ideal for social media and presentations",
+    "More plans are available — ask us on WhatsApp for prices"
+   ]
+  },
+  {
+   "name": "Figma Professional",
+   "category": "Design & Creative",
+   "price": 1499,
+   "badge": "",
+   "letter": "F",
+   "color1": "#f24e1e",
+   "color2": "#7c1d6f",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 1499
+    }
+   ],
+   "about_bn": "Figma Professional — UI/UX ডিজাইন ও টিম কোলাবোরেশনের জন্য পেশাদার টুল।",
+   "points_bn": [
+    "UI/UX ডিজাইন ও প্রোটোটাইপ",
+    "রিয়েল-টাইম টিমওয়ার্ক",
+    "শেয়ার্ড লাইব্রেরি",
+    "ব্রাউজার ও অ্যাপে ব্যবহারযোগ্য"
+   ],
+   "about_en": "Figma Professional — a professional tool for UI/UX design and team collaboration.",
+   "points_en": [
+    "UI/UX design and prototyping",
+    "Real-time teamwork",
+    "Shared libraries",
+    "Works in browser and app"
+   ]
+  },
+  {
+   "name": "Microsoft Office 2021 Pro Plus",
+   "category": "Microsoft Office",
+   "price": 1200,
+   "badge": "Lifetime",
+   "letter": "O",
+   "color1": "#d83b01",
+   "color2": "#7a1f00",
+   "image": "",
+   "plans": [],
+   "about_bn": "Microsoft Office 2021 Pro Plus — Word, Excel, PowerPoint সহ পূর্ণ অফিস প্যাকেজ।",
+   "points_bn": [
+    "Word, Excel, PowerPoint, Outlook",
+    "অফলাইনে কাজ করা যায়",
+    "লাইসেন্স কী দিয়ে অ্যাক্টিভেশন",
+    "পড়াশোনা ও অফিসের জন্য উপযোগী"
+   ],
+   "about_en": "Microsoft Office 2021 Pro Plus — the complete office suite including Word, Excel and PowerPoint.",
+   "points_en": [
+    "Word, Excel, PowerPoint, Outlook",
+    "Works offline",
+    "Activation with a license key",
+    "Suitable for study and office"
+   ]
+  },
+  {
+   "name": "Windows 10 Pro Key",
+   "category": "Windows",
+   "price": 650,
+   "badge": "",
+   "letter": "W",
+   "color1": "#0078d4",
+   "color2": "#003a6b",
+   "image": "",
+   "plans": [],
+   "about_bn": "Windows 10 Pro লাইসেন্স কী — আপনার পিসি অ্যাক্টিভেট করুন ও Pro ফিচার ব্যবহার করুন।",
+   "points_bn": [
+    "লাইসেন্স কী দিয়ে অ্যাক্টিভেশন",
+    "BitLocker ও Remote Desktop",
+    "নিরাপদ ও স্থিতিশীল",
+    "সহজ ইনস্টলেশন গাইড"
+   ],
+   "about_en": "Windows 10 Pro license key — activate your PC and use Pro features.",
+   "points_en": [
+    "Activation with a license key",
+    "BitLocker and Remote Desktop",
+    "Safe and stable",
+    "Easy installation guide"
+   ]
+  },
+  {
+   "name": "NordVPN",
+   "category": "VPN & Security",
+   "price": 499,
+   "badge": "",
+   "letter": "N",
+   "color1": "#4687ff",
+   "color2": "#1b2a5e",
+   "image": "",
+   "plans": [
+    {
+     "label": "Shared account",
+     "price": 499
+    }
+   ],
+   "about_bn": "NordVPN — নিরাপদ ও দ্রুত VPN দিয়ে ইন্টারনেটে প্রাইভেসি বজায় রাখুন।",
+   "points_bn": [
+    "দ্রুত গতির সার্ভার",
+    "একাধিক দেশে সার্ভার",
+    "পাবলিক Wi-Fi-এ সুরক্ষা",
+    "সব প্রধান ডিভাইসে অ্যাপ"
+   ],
+   "about_en": "NordVPN — keep your privacy online with a secure and fast VPN.",
+   "points_en": [
+    "High-speed servers",
+    "Servers in many countries",
+    "Protection on public Wi-Fi",
+    "Apps for all major devices"
+   ]
+  },
+  {
+   "name": "ExpressVPN",
+   "category": "VPN & Security",
+   "price": 699,
+   "badge": "",
+   "letter": "E",
+   "color1": "#da3940",
+   "color2": "#6b1218",
+   "image": "",
+   "plans": [],
+   "about_bn": "ExpressVPN — স্থিতিশীল সংযোগ ও শক্তিশালী এনক্রিপশনসহ প্রিমিয়াম VPN।",
+   "points_bn": [
+    "শক্তিশালী এনক্রিপশন",
+    "স্থিতিশীল সংযোগ",
+    "বহু দেশে সার্ভার",
+    "সব প্রধান ডিভাইসে অ্যাপ"
+   ],
+   "about_en": "ExpressVPN — a premium VPN with a stable connection and strong encryption.",
+   "points_en": [
+    "Strong encryption",
+    "Stable connection",
+    "Servers in many countries",
+    "Apps for all major devices"
+   ]
+  },
+  {
+   "name": "Surfshark VPN",
+   "category": "VPN & Security",
+   "price": 399,
+   "badge": "",
+   "letter": "S",
+   "color1": "#1eb8c4",
+   "color2": "#0a3e47",
+   "image": "",
+   "plans": [
+    {
+     "label": "Shared · 1 Month",
+     "price": 399
+    }
+   ],
+   "about_bn": "Surfshark VPN — সাশ্রয়ী দামে নিরাপদ ব্রাউজিং ও প্রাইভেসি।",
+   "points_bn": [
+    "দ্রুত ও নিরাপদ সংযোগ",
+    "বহু দেশে সার্ভার",
+    "বিজ্ঞাপন ব্লকার",
+    "সব প্রধান ডিভাইসে অ্যাপ"
+   ],
+   "about_en": "Surfshark VPN — secure browsing and privacy at an affordable price.",
+   "points_en": [
+    "Fast and secure connection",
+    "Servers in many countries",
+    "Ad blocker",
+    "Apps for all major devices"
+   ]
+  },
+  {
+   "name": "Mubi",
+   "category": "Streaming",
+   "price": 399,
+   "badge": "🆕 New",
+   "letter": "M",
+   "color1": "#2b2b2b",
+   "color2": "#000000",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 399
+    }
+   ],
+   "about_bn": "MUBI আর্টহাউস, ইন্ডি ও ক্ল্যাসিক সিনেমার বাছাই করা স্ট্রিমিং সার্ভিস।",
+   "points_bn": [
+    "বাছাই করা আর্টহাউস, ইন্ডি ও বিশ্বসিনেমা",
+    "প্রতিদিন একটি নতুন সিনেমা হাইলাইট",
+    "ফোন, ট্যাব, ল্যাপটপ ও টিভিতে দেখা যায়"
+   ],
+   "about_en": "MUBI is a curated streaming service for art-house, indie and classic films.",
+   "points_en": [
+    "Hand-picked art-house, indie and world cinema",
+    "A new film highlighted every day",
+    "Watch on phone, tablet, laptop and TV"
+   ]
+  },
+  {
+   "name": "Hulu",
+   "category": "Streaming",
+   "price": 599,
+   "badge": "🆕 New",
+   "letter": "H",
+   "color1": "#1ce783",
+   "color2": "#0b6b3a",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 599
+    }
+   ],
+   "about_bn": "Hulu-তে জনপ্রিয় টিভি শো, সিনেমা ও Hulu Originals চাহিদামতো দেখা যায়।",
+   "points_bn": [
+    "বর্তমান টিভি শো, সিনেমা ও Hulu Originals",
+    "প্ল্যান অনুযায়ী বিজ্ঞাপনসহ বা বিজ্ঞাপন ছাড়া",
+    "অঞ্চলভিত্তিক সার্ভিস — বাংলাদেশ থেকে ব্যবহারের নিয়ম WhatsApp-এ জেনে নিন"
+   ],
+   "about_en": "Hulu offers popular TV shows, movies and Hulu Originals on demand.",
+   "points_en": [
+    "Current TV shows, movies and Hulu Originals",
+    "Ad-supported or ad-free depending on the plan",
+    "Region-limited service — ask us on WhatsApp about access from Bangladesh"
+   ]
+  },
+  {
+   "name": "SonyLIV",
+   "category": "Streaming",
+   "price": 299,
+   "badge": "🆕 New",
+   "letter": "S",
+   "color1": "#f97316",
+   "color2": "#7c2d12",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 299
+    }
+   ],
+   "about_bn": "SonyLIV-এ ভারতীয় টিভি শো, সিনেমা, ওরিজিনাল ও লাইভ স্পোর্টস দেখা যায়।",
+   "points_bn": [
+    "হিন্দি ও আঞ্চলিক সিনেমা, সিরিজ ও ওরিজিনাল",
+    "লাইভ স্পোর্টস ও জনপ্রিয় টিভি শো",
+    "অঞ্চলভিত্তিক সার্ভিস — বাংলাদেশ থেকে ব্যবহারের নিয়ম WhatsApp-এ জেনে নিন"
+   ],
+   "about_en": "SonyLIV streams Indian TV shows, movies, originals and live sports.",
+   "points_en": [
+    "Hindi and regional movies, series and originals",
+    "Live sports and popular TV shows",
+    "Region-limited service — ask us on WhatsApp about access from Bangladesh"
+   ]
+  },
+  {
+   "name": "ESPN+",
+   "category": "Streaming",
+   "price": 599,
+   "badge": "🆕 New",
+   "letter": "E",
+   "color1": "#d00000",
+   "color2": "#5a0000",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 599
+    }
+   ],
+   "about_bn": "ESPN+ হলো স্পোর্টস স্ট্রিমিং সার্ভিস, যেখানে লাইভ খেলা, ওরিজিনাল ও অন-ডিমান্ড কনটেন্ট পাওয়া যায়।",
+   "points_bn": [
+    "লাইভ স্পোর্টস ইভেন্ট ও ম্যাচ",
+    "ওরিজিনাল স্পোর্টস শো ও ডকুমেন্টারি",
+    "অঞ্চলভিত্তিক সার্ভিস — বাংলাদেশ থেকে ব্যবহারের নিয়ম WhatsApp-এ জেনে নিন"
+   ],
+   "about_en": "ESPN+ is a sports streaming service with live games, originals and on-demand content.",
+   "points_en": [
+    "Live sports events and matches",
+    "Original sports shows and documentaries",
+    "Region-limited service — ask us on WhatsApp about access from Bangladesh"
+   ]
+  },
+  {
+   "name": "HBO Max",
+   "category": "Streaming",
+   "price": 399,
+   "badge": "🆕 New",
+   "letter": "H",
+   "color1": "#5b2bd3",
+   "color2": "#1b0b52",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 399
+    }
+   ],
+   "about_bn": "HBO Max-এ HBO সিরিজ, ব্লকবাস্টার সিনেমা ও ওরিজিনাল দেখা যায়।",
+   "points_bn": [
+    "HBO সিরিজ, সিনেমা ও ওরিজিনাল",
+    "নির্দিষ্ট প্ল্যানে অফলাইনে দেখার জন্য ডাউনলোড",
+    "অঞ্চলভিত্তিক সার্ভিস — বাংলাদেশ থেকে ব্যবহারের নিয়ম WhatsApp-এ জেনে নিন"
+   ],
+   "about_en": "HBO Max streams HBO series, blockbuster movies and originals.",
+   "points_en": [
+    "HBO series, films and originals",
+    "Downloads for offline viewing on supported plans",
+    "Region-limited service — ask us on WhatsApp about access from Bangladesh"
+   ]
+  },
+  {
+   "name": "ZEE5",
+   "category": "Streaming",
+   "price": 499,
+   "badge": "🆕 New",
+   "letter": "Z",
+   "color1": "#7b2cbf",
+   "color2": "#240046",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 499
+    }
+   ],
+   "about_bn": "ZEE5-এ ভারতীয় সিনেমা, ওয়েব সিরিজ, টিভি শো ও লাইভ চ্যানেল পাওয়া যায়।",
+   "points_bn": [
+    "হিন্দি, বাংলা ও আঞ্চলিক সিনেমা ও ওরিজিনাল",
+    "জনপ্রিয় টিভি সিরিয়াল ও লাইভ চ্যানেল",
+    "অঞ্চলভিত্তিক সার্ভিস — বাংলাদেশ থেকে ব্যবহারের নিয়ম WhatsApp-এ জেনে নিন",
+    "আরও প্ল্যান আছে — দামের জন্য WhatsApp-এ জিজ্ঞেস করুন"
+   ],
+   "about_en": "ZEE5 offers Indian movies, web series, TV shows and live channels.",
+   "points_en": [
+    "Hindi, Bengali and regional movies and originals",
+    "Popular TV serials and live channels",
+    "Region-limited service — ask us on WhatsApp about access from Bangladesh",
+    "More plans are available — ask us on WhatsApp for prices"
+   ]
+  },
+  {
+   "name": "AMC+",
+   "category": "Streaming",
+   "price": 299,
+   "badge": "🆕 New",
+   "letter": "A+",
+   "color1": "#2563eb",
+   "color2": "#0f172a",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 299
+    }
+   ],
+   "about_bn": "AMC+ এ AMC ওরিজিনাল, প্রশংসিত ড্রামা ও জনরা-ভিত্তিক সিরিজ দেখা যায়।",
+   "points_bn": [
+    "AMC ও AMC+ ওরিজিনাল সিরিজ",
+    "ড্রামা, থ্রিলার ও হরর টাইটেল",
+    "অঞ্চলভিত্তিক সার্ভিস — বাংলাদেশ থেকে ব্যবহারের নিয়ম WhatsApp-এ জেনে নিন",
+    "আরও প্ল্যান আছে — দামের জন্য WhatsApp-এ জিজ্ঞেস করুন"
+   ],
+   "about_en": "AMC+ streams AMC originals, acclaimed dramas and genre favourites.",
+   "points_en": [
+    "AMC and AMC+ original series",
+    "Dramas, thrillers and horror titles",
+    "Region-limited service — ask us on WhatsApp about access from Bangladesh",
+    "More plans are available — ask us on WhatsApp for prices"
+   ]
+  },
+  {
+   "name": "Crunchyroll",
+   "category": "Streaming",
+   "price": 249,
+   "badge": "🆕 New",
+   "letter": "C",
+   "color1": "#f47521",
+   "color2": "#7c2d12",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 249
+    }
+   ],
+   "about_bn": "Crunchyroll হলো জনপ্রিয় অ্যানিমে স্ট্রিমিং সার্ভিস।",
+   "points_bn": [
+    "নতুন সিমুলকাস্টসহ বিশাল অ্যানিমে লাইব্রেরি",
+    "প্রিমিয়াম প্ল্যানে বিজ্ঞাপন ছাড়া দেখা",
+    "ফোন, ট্যাব, পিসি ও টিভিতে দেখা যায়"
+   ],
+   "about_en": "Crunchyroll is a leading anime streaming service.",
+   "points_en": [
+    "Large anime library including new simulcasts",
+    "Ad-free viewing on premium plans",
+    "Watch on phone, tablet, PC and TV"
+   ]
+  },
+  {
+   "name": "Paramount+",
+   "category": "Streaming",
+   "price": 299,
+   "badge": "🆕 New",
+   "letter": "P+",
+   "color1": "#0064ff",
+   "color2": "#001a66",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 299
+    }
+   ],
+   "about_bn": "Paramount+ এ Paramount, Nickelodeon সহ আরও অনেকের সিনেমা, সিরিজ ও লাইভ কনটেন্ট দেখা যায়।",
+   "points_bn": [
+    "Paramount সিনেমা, সিরিজ ও ওরিজিনাল",
+    "Nickelodeon এর শিশুতোষ কনটেন্ট",
+    "অঞ্চলভিত্তিক সার্ভিস — বাংলাদেশ থেকে ব্যবহারের নিয়ম WhatsApp-এ জেনে নিন"
+   ],
+   "about_en": "Paramount+ streams movies, series and live content from Paramount, Nickelodeon and more.",
+   "points_en": [
+    "Paramount movies, series and originals",
+    "Kids content from Nickelodeon",
+    "Region-limited service — ask us on WhatsApp about access from Bangladesh"
+   ]
+  },
+  {
+   "name": "JioHotstar",
+   "category": "Streaming",
+   "price": 699,
+   "badge": "🆕 New",
+   "letter": "J",
+   "color1": "#6d28d9",
+   "color2": "#1e1b4b",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 699
+    }
+   ],
+   "about_bn": "JioHotstar এক অ্যাপেই সিনেমা, সিরিজ, শিশুতোষ কনটেন্ট ও লাইভ স্পোর্টস দেয়।",
+   "points_bn": [
+    "অনেক ভারতীয় ভাষায় সিনেমা, সিরিজ ও টিভি শো",
+    "লাইভ ক্রিকেট ও অন্যান্য খেলা",
+    "অঞ্চলভিত্তিক সার্ভিস — বাংলাদেশ থেকে ব্যবহারের নিয়ম WhatsApp-এ জেনে নিন",
+    "আরও প্ল্যান আছে — দামের জন্য WhatsApp-এ জিজ্ঞেস করুন"
+   ],
+   "about_en": "JioHotstar brings movies, series, kids content and live sports together in one app.",
+   "points_en": [
+    "Movies, series and TV shows in many Indian languages",
+    "Live cricket and other sports",
+    "Region-limited service — ask us on WhatsApp about access from Bangladesh",
+    "More plans are available — ask us on WhatsApp for prices"
+   ]
+  },
+  {
+   "name": "Shudder",
+   "category": "Streaming",
+   "price": 399,
+   "badge": "🆕 New",
+   "letter": "S",
+   "color1": "#b91c1c",
+   "color2": "#1f0505",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 399
+    }
+   ],
+   "about_bn": "Shudder হরর, থ্রিলার ও অতিপ্রাকৃত টাইটেলের জন্য বিশেষ স্ট্রিমিং সার্ভিস।",
+   "points_bn": [
+    "হরর, থ্রিলার ও অতিপ্রাকৃত সিনেমা ও সিরিজ",
+    "Shudder Originals ও বাছাই করা কালেকশন",
+    "অঞ্চলভিত্তিক সার্ভিস — বাংলাদেশ থেকে ব্যবহারের নিয়ম WhatsApp-এ জেনে নিন"
+   ],
+   "about_en": "Shudder is a streaming service dedicated to horror, thriller and supernatural titles.",
+   "points_en": [
+    "Horror, thriller and supernatural movies and series",
+    "Shudder Originals and curated collections",
+    "Region-limited service — ask us on WhatsApp about access from Bangladesh"
+   ]
+  },
+  {
+   "name": "Apple Music",
+   "category": "Streaming",
+   "price": 399,
+   "badge": "🆕 New",
+   "letter": "A",
+   "color1": "#fb2d55",
+   "color2": "#7a0f26",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 399
+    }
+   ],
+   "about_bn": "Apple Music-এ বিশাল গানের সংগ্রহ, প্লেলিস্ট ও রেডিও পাওয়া যায়।",
+   "points_bn": [
+    "বিজ্ঞাপন ছাড়া মিউজিক স্ট্রিমিং",
+    "অফলাইনে শোনার জন্য গান ডাউনলোড",
+    "সমর্থিত ডিভাইসে Lossless ও Spatial Audio"
+   ],
+   "about_en": "Apple Music offers a huge catalogue of songs, playlists and radio.",
+   "points_en": [
+    "Ad-free music streaming",
+    "Download songs to listen offline",
+    "Lossless and Spatial Audio on supported devices"
+   ]
+  },
+  {
+   "name": "Audible Plus",
+   "category": "Streaming",
+   "price": 1999,
+   "badge": "🆕 New",
+   "letter": "A",
+   "color1": "#f59e0b",
+   "color2": "#7c2d12",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 1999
+    }
+   ],
+   "about_bn": "Audible Plus-এ অডিওবুক, পডকাস্ট ও ওরিজিনাল কনটেন্টের লাইব্রেরি পাওয়া যায়।",
+   "points_bn": [
+    "অডিওবুক, পডকাস্ট ও Audible Originals",
+    "Audible অ্যাপে অফলাইনে শোনা যায়",
+    "পড়াশোনা, ভ্রমণ ও যাতায়াতে দারুণ"
+   ],
+   "about_en": "Audible Plus gives access to a library of audiobooks, podcasts and originals.",
+   "points_en": [
+    "Audiobooks, podcasts and Audible Originals",
+    "Listen offline in the Audible app",
+    "Great for study, travel and commuting"
+   ]
+  },
+  {
+   "name": "Audible Premium Plus",
+   "category": "Streaming",
+   "price": 2999,
+   "badge": "🆕 New",
+   "letter": "A+",
+   "color1": "#f59e0b",
+   "color2": "#7c2d12",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 2999
+    }
+   ],
+   "about_bn": "Audible Premium Plus-এ Plus লাইব্রেরির পাশাপাশি যেকোনো অডিওবুকের জন্য মাসিক ক্রেডিট পাওয়া যায় (প্ল্যান অনুযায়ী ভিন্ন হতে পারে)।",
+   "points_bn": [
+    "পছন্দের অডিওবুকের জন্য মাসিক ক্রেডিট (প্ল্যান অনুযায়ী)",
+    "অডিওবুক ও পডকাস্টের Plus লাইব্রেরি",
+    "Audible অ্যাপে অফলাইনে শোনা যায়"
+   ],
+   "about_en": "Audible Premium Plus adds monthly credits for any audiobook on top of the Plus catalogue (plan details may vary).",
+   "points_en": [
+    "Monthly credit to pick an audiobook (varies by plan)",
+    "Plus catalogue of audiobooks and podcasts",
+    "Listen offline in the Audible app"
+   ]
+  },
+  {
+   "name": "Skillshare Premium",
+   "category": "AI & Education",
+   "price": 999,
+   "badge": "🆕 New",
+   "letter": "S",
+   "color1": "#00b894",
+   "color2": "#06453a",
+   "image": "",
+   "plans": [
+    {
+     "label": "Starting plan",
+     "price": 999
+    }
+   ],
+   "about_bn": "Skillshare Premium-এ ডিজাইন, ভিডিও, লেখালেখি ও বিজনেসের হাজার হাজার ক্লাস পাওয়া যায়।",
+   "points_bn": [
+    "ডিজাইন, ভিডিও, লেখালেখি ও বিজনেসের ক্লাস",
+    "যেকোনো ডিভাইসে নিজের গতিতে শেখা",
+    "ক্লাস প্রজেক্ট ও কমিউনিটির মতামত",
+    "আরও প্ল্যান আছে — দামের জন্য WhatsApp-এ জিজ্ঞেস করুন"
+   ],
+   "about_en": "Skillshare Premium unlocks thousands of creative and business classes.",
+   "points_en": [
+    "Classes in design, video, writing and business",
+    "Learn at your own pace on any device",
+    "Class projects and community feedback",
+    "More plans are available — ask us on WhatsApp for prices"
+   ]
+  },
+  {
+   "name": "Scribd Premium",
+   "category": "AI & Education",
+   "price": 499,
+   "badge": "🆕 New",
+   "letter": "S",
+   "color1": "#1e7b85",
+   "color2": "#0b3a40",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 499
+    },
+    {
+     "label": "2 Months",
+     "price": 949
+    }
+   ],
+   "about_bn": "Scribd-এ ই-বুক, অডিওবুক, ম্যাগাজিন ও ডকুমেন্টের বিশাল লাইব্রেরি পাওয়া যায়।",
+   "points_bn": [
+    "ই-বুক, অডিওবুক ও ম্যাগাজিন",
+    "পড়াশোনা ও গবেষণার জন্য ডকুমেন্ট পড়া",
+    "ওয়েব ও মোবাইল অ্যাপে চলে"
+   ],
+   "about_en": "Scribd gives access to a large library of ebooks, audiobooks, magazines and documents.",
+   "points_en": [
+    "Ebooks, audiobooks and magazines",
+    "Read documents for study and research",
+    "Works on web and mobile apps"
+   ]
+  },
+  {
+   "name": "Paperpal Prime",
+   "category": "AI & Education",
+   "price": 999,
+   "badge": "🆕 New",
+   "letter": "P",
+   "color1": "#4f46e5",
+   "color2": "#1e1b4b",
+   "image": "",
+   "plans": [
+    {
+     "label": "Starting plan",
+     "price": 999
+    }
+   ],
+   "about_bn": "Paperpal একাডেমিক পেপারের জন্য তৈরি AI রাইটিং সহকারী।",
+   "points_bn": [
+    "একাডেমিক গ্রামার, ভাষা ও টোন সংশোধন",
+    "প্যারাফ্রেজ ও লেখার পরামর্শ",
+    "Word, Google Docs ও Overleaf-এ কাজ করে",
+    "আরও প্ল্যান আছে — দামের জন্য WhatsApp-এ জিজ্ঞেস করুন"
+   ],
+   "about_en": "Paperpal is an AI writing assistant made for academic papers.",
+   "points_en": [
+    "Academic grammar, language and tone correction",
+    "Paraphrasing and writing suggestions",
+    "Works with Word, Google Docs and Overleaf",
+    "More plans are available — ask us on WhatsApp for prices"
+   ]
+  },
+  {
+   "name": "GitHub Copilot Pro",
+   "category": "AI & Education",
+   "price": 1999,
+   "badge": "🆕 New",
+   "letter": "G",
+   "color1": "#6e40c9",
+   "color2": "#2d1b69",
+   "image": "",
+   "plans": [],
+   "about_bn": "GitHub Copilot আপনার কোড এডিটরের ভেতরেই AI পেয়ার প্রোগ্রামার।",
+   "points_bn": [
+    "VS Code, JetBrains সহ আরও এডিটরে কোড সাজেশন ও চ্যাট",
+    "টেস্ট, ডিবাগিং ও রিফ্যাক্টরিংয়ে সাহায্য",
+    "সমর্থিত প্ল্যানে একাধিক AI মডেল"
+   ],
+   "about_en": "GitHub Copilot is an AI pair programmer inside your code editor.",
+   "points_en": [
+    "Code completions and chat in VS Code, JetBrains and more",
+    "Help with tests, debugging and refactoring",
+    "Access to multiple AI models on supported plans"
+   ]
+  },
+  {
+   "name": "Cursor AI Pro",
+   "category": "AI & Education",
+   "price": 1799,
+   "badge": "🆕 New",
+   "letter": "C",
+   "color1": "#334155",
+   "color2": "#0f172a",
+   "image": "",
+   "plans": [
+    {
+     "label": "Starting plan",
+     "price": 1799
+    }
+   ],
+   "about_bn": "Cursor একটি AI-ভিত্তিক কোড এডিটর, যা দ্রুত কোড লিখতে ও রিফ্যাক্টর করতে সাহায্য করে।",
+   "points_bn": [
+    "AI কোড কমপ্লিশন ও মাল্টি-ফাইল এডিটিং",
+    "আপনার কোডবেসের সাথে চ্যাট",
+    "শীর্ষস্থানীয় AI মডেল (প্ল্যান অনুযায়ী)",
+    "আরও প্ল্যান আছে — দামের জন্য WhatsApp-এ জিজ্ঞেস করুন"
+   ],
+   "about_en": "Cursor is an AI-first code editor that helps you write and refactor code faster.",
+   "points_en": [
+    "AI code completion and multi-file editing",
+    "Chat with your codebase",
+    "Leading AI models (varies by plan)",
+    "More plans are available — ask us on WhatsApp for prices"
+   ]
+  },
+  {
+   "name": "SuperGrok (Grok AI)",
+   "category": "AI & Education",
+   "price": 2999,
+   "badge": "🆕 New",
+   "letter": "G",
+   "color1": "#1f2937",
+   "color2": "#6b7280",
+   "image": "",
+   "plans": [],
+   "about_bn": "SuperGrok হলো xAI-এর Grok AI সহকারীর প্রিমিয়াম প্ল্যান।",
+   "points_bn": [
+    "উন্নত রিজনিংসহ দ্রুত AI উত্তর",
+    "লেখালেখি, গবেষণা ও কোডিংয়ে সাহায্য",
+    "ছবি বোঝা ও বেশি ব্যবহারের সীমা"
+   ],
+   "about_en": "SuperGrok is xAI's premium plan for the Grok AI assistant.",
+   "points_en": [
+    "Fast AI answers with advanced reasoning",
+    "Help with writing, research and coding",
+    "Image understanding and higher usage limits"
+   ]
+  },
+  {
+   "name": "Leonardo AI",
+   "category": "AI & Education",
+   "price": 1799,
+   "badge": "🆕 New",
+   "letter": "L",
+   "color1": "#7c3aed",
+   "color2": "#1e1b4b",
+   "image": "",
+   "plans": [
+    {
+     "label": "Essential Personal Plan",
+     "price": 1799
+    }
+   ],
+   "about_bn": "Leonardo AI টেক্সট লিখে ছবি ও আর্ট তৈরি করে।",
+   "points_bn": [
+    "বিভিন্ন আর্ট স্টাইলে AI ছবি তৈরি",
+    "হাই-রেজোলিউশন আউটপুট ও এডিটিং টুল",
+    "ডিজাইন, সোশ্যাল মিডিয়া ও ব্র্যান্ডিংয়ে কাজের",
+    "আরও প্ল্যান আছে — দামের জন্য WhatsApp-এ জিজ্ঞেস করুন"
+   ],
+   "about_en": "Leonardo AI generates images and art from text prompts.",
+   "points_en": [
+    "AI image generation in many art styles",
+    "High-resolution output and editing tools",
+    "Useful for design, social media and branding",
+    "More plans are available — ask us on WhatsApp for prices"
+   ]
+  },
+  {
+   "name": "Ideogram AI Pro",
+   "category": "AI & Education",
+   "price": 1199,
+   "badge": "🆕 New",
+   "letter": "I",
+   "color1": "#f97316",
+   "color2": "#7c2d12",
+   "image": "",
+   "plans": [
+    {
+     "label": "Basic plan",
+     "price": 1199
+    }
+   ],
+   "about_bn": "Ideogram পরিষ্কার লেখাসহ AI ছবি তৈরি করে।",
+   "points_bn": [
+    "ছবির ভেতরে স্পষ্ট লেখাসহ টেক্সট-টু-ইমেজ",
+    "লোগো, পোস্টার ও ব্যানারের জন্য দারুণ",
+    "পেইড প্ল্যানে হাই-রেজোলিউশন ডাউনলোড",
+    "আরও প্ল্যান আছে — দামের জন্য WhatsApp-এ জিজ্ঞেস করুন"
+   ],
+   "about_en": "Ideogram creates AI images with accurate, readable text.",
+   "points_en": [
+    "Text-to-image with clear text inside images",
+    "Great for logos, posters and banners",
+    "Higher-resolution downloads on paid plans",
+    "More plans are available — ask us on WhatsApp for prices"
+   ]
+  },
+  {
+   "name": "Lovable Pro",
+   "category": "AI & Education",
+   "price": 3499,
+   "badge": "🆕 New",
+   "letter": "L",
+   "color1": "#ec4899",
+   "color2": "#4a0e2a",
+   "image": "",
+   "plans": [
+    {
+     "label": "Pro",
+     "price": 3499
+    },
+    {
+     "label": "Business",
+     "price": 10199
+    }
+   ],
+   "about_bn": "Lovable সাধারণ ভাষায় লিখে ওয়েব অ্যাপ বানায়।",
+   "points_bn": [
+    "অ্যাপের বর্ণনা দিলেই কাজ করা কোড",
+    "AI-র সাথে চ্যাট করে প্রজেক্ট এডিট",
+    "নিজের হোস্টিংয়ের জন্য কোড এক্সপোর্ট"
+   ],
+   "about_en": "Lovable builds web apps from plain-language prompts.",
+   "points_en": [
+    "Describe an app and get working code",
+    "Edit your project by chatting with AI",
+    "Export code you can host yourself"
+   ]
+  },
+  {
+   "name": "Bolt.new Pro",
+   "category": "AI & Education",
+   "price": 1999,
+   "badge": "🆕 New",
+   "letter": "B",
+   "color1": "#2563eb",
+   "color2": "#0b1b4a",
+   "image": "",
+   "plans": [
+    {
+     "label": "Starting plan",
+     "price": 1999
+    }
+   ],
+   "about_bn": "Bolt.new ব্রাউজারেই প্রম্পট থেকে ফুল-স্ট্যাক ওয়েব অ্যাপ বানায় ও চালায়।",
+   "points_bn": [
+    "AI প্রম্পটে অ্যাপ তৈরি ও এডিট",
+    "ব্রাউজার থেকেই প্রিভিউ ও ডিপ্লয়",
+    "প্রোটোটাইপ ও ল্যান্ডিং পেজের জন্য ভালো",
+    "আরও প্ল্যান আছে — দামের জন্য WhatsApp-এ জিজ্ঞেস করুন"
+   ],
+   "about_en": "Bolt.new builds and runs full-stack web apps from a prompt in your browser.",
+   "points_en": [
+    "Generate and edit apps with AI prompts",
+    "Preview and deploy from the browser",
+    "Good for prototypes and landing pages",
+    "More plans are available — ask us on WhatsApp for prices"
+   ]
+  },
+  {
+   "name": "ElevenLabs",
+   "category": "AI & Education",
+   "price": 899,
+   "badge": "🆕 New",
+   "letter": "E",
+   "color1": "#3f3f46",
+   "color2": "#09090b",
+   "image": "",
+   "plans": [
+    {
+     "label": "Starter plan",
+     "price": 899
+    }
+   ],
+   "about_bn": "ElevenLabs লেখাকে স্বাভাবিক AI কণ্ঠে রূপান্তর করে।",
+   "points_bn": [
+    "অনেক ভাষায় বাস্তবসম্মত AI টেক্সট-টু-স্পিচ",
+    "একাধিক কণ্ঠ ও স্টাইল",
+    "ভিডিও, অডিওবুক ও কোর্সের জন্য (বাণিজ্যিক ব্যবহারের নিয়ম প্ল্যানে দেখুন)",
+    "আরও প্ল্যান আছে — দামের জন্য WhatsApp-এ জিজ্ঞেস করুন"
+   ],
+   "about_en": "ElevenLabs turns text into natural-sounding AI voices.",
+   "points_en": [
+    "Realistic AI text-to-speech in many languages",
+    "Multiple voices and styles",
+    "For videos, audiobooks and courses (check plan terms for commercial use)",
+    "More plans are available — ask us on WhatsApp for prices"
+   ]
+  },
+  {
+   "name": "Ollama Pro",
+   "category": "AI & Education",
+   "price": 3499,
+   "badge": "🆕 New",
+   "letter": "O",
+   "color1": "#334155",
+   "color2": "#0f172a",
+   "image": "",
+   "plans": [],
+   "about_bn": "Ollama Pro হলো Ollama AI প্ল্যাটফর্মের পেইড প্ল্যান, যেখানে ব্যবহারের সীমা বেশি।",
+   "points_bn": [
+    "ওপেন AI মডেল চালানো ও ব্যবহার",
+    "ফ্রি প্ল্যানের চেয়ে বেশি সীমা",
+    "ডেভেলপার ও AI শিক্ষার্থীদের কাজের"
+   ],
+   "about_en": "Ollama Pro is a paid plan for the Ollama AI platform with higher usage limits.",
+   "points_en": [
+    "Run and use open AI models",
+    "Higher limits than the free plan",
+    "Handy for developers and AI learners"
+   ]
+  },
+  {
+   "name": "ClickUp AI",
+   "category": "Software & Productivity",
+   "price": 1499,
+   "badge": "🆕 New",
+   "letter": "C",
+   "color1": "#7b68ee",
+   "color2": "#2b1f6e",
+   "image": "",
+   "plans": [],
+   "about_bn": "ClickUp একটি প্রজেক্ট ম্যানেজমেন্ট প্ল্যাটফর্ম; ClickUp AI যোগ করে লেখায় সাহায্য, সারাংশ ও অটোমেশন।",
+   "points_bn": [
+    "টাস্ক, ডকুমেন্ট ও প্রজেক্ট এক জায়গায়",
+    "AI সারাংশ ও লেখায় সাহায্য",
+    "অনেক টুলের সাথে সংযোগ"
+   ],
+   "about_en": "ClickUp is a project management platform; ClickUp AI adds writing help, summaries and automation.",
+   "points_en": [
+    "Tasks, docs and projects in one place",
+    "AI summaries and writing help",
+    "Integrates with many other tools"
+   ]
+  },
+  {
+   "name": "iLovePDF Premium",
+   "category": "Software & Productivity",
+   "price": 799,
+   "badge": "🆕 New",
+   "letter": "I",
+   "color1": "#e11d48",
+   "color2": "#4c0519",
+   "image": "",
+   "plans": [],
+   "about_bn": "iLovePDF Premium-এ PDF মার্জ, স্প্লিট, কম্প্রেস ও কনভার্টের সীমা বেশি পাওয়া যায়।",
+   "points_bn": [
+    "PDF মার্জ, স্প্লিট, কম্প্রেস ও কনভার্ট",
+    "বড় ফাইল ও ব্যাচ প্রসেসিং",
+    "ব্রাউজার ও ডেস্কটপ অ্যাপে চলে"
+   ],
+   "about_en": "iLovePDF Premium unlocks higher limits for merging, splitting, compressing and converting PDFs.",
+   "points_en": [
+    "Merge, split, compress and convert PDFs",
+    "Larger files and batch processing",
+    "Works in the browser and desktop apps"
+   ]
+  },
+  {
+   "name": "TradingView",
+   "category": "Software & Productivity",
+   "price": 3199,
+   "badge": "🆕 New",
+   "letter": "T",
+   "color1": "#2962ff",
+   "color2": "#0a1f6b",
+   "image": "",
+   "plans": [
+    {
+     "label": "Essential plan",
+     "price": 3199
+    }
+   ],
+   "about_bn": "TradingView ট্রেডার ও শিক্ষার্থীদের জন্য উন্নত চার্ট, ইন্ডিকেটর ও মার্কেট ডেটা দেয়।",
+   "points_bn": [
+    "উন্নত চার্ট ও ১০০+ ইন্ডিকেটর",
+    "প্রাইস অ্যালার্ট ও কাস্টম ওয়াচলিস্ট",
+    "ওয়েব, ডেস্কটপ ও মোবাইলে চলে",
+    "আরও প্ল্যান আছে — দামের জন্য WhatsApp-এ জিজ্ঞেস করুন"
+   ],
+   "about_en": "TradingView offers advanced charts, indicators and market data for traders and learners.",
+   "points_en": [
+    "Advanced charts and 100+ indicators",
+    "Price alerts and custom watchlists",
+    "Works on web, desktop and mobile",
+    "More plans are available — ask us on WhatsApp for prices"
+   ]
+  },
+  {
+   "name": "Kittl AI Expert",
+   "category": "Design & Creative",
+   "price": 1999,
+   "badge": "🆕 New",
+   "letter": "K",
+   "color1": "#ec4899",
+   "color2": "#3b0a2a",
+   "image": "",
+   "plans": [],
+   "about_bn": "Kittl লোগো, পোস্টার ও প্রিন্ট-রেডি গ্রাফিক্সের জন্য AI সুবিধাসহ অনলাইন ডিজাইন টুল।",
+   "points_bn": [
+    "টেমপ্লেট, ফন্ট ও AI ডিজাইন টুল",
+    "PNG, JPG, SVG ও PDF এক্সপোর্ট",
+    "ব্র্যান্ড কালার ও ব্যাকগ্রাউন্ড রিমুভার"
+   ],
+   "about_en": "Kittl is an online design tool for logos, posters and print-ready graphics with AI features.",
+   "points_en": [
+    "Templates, fonts and AI design tools",
+    "Export in PNG, JPG, SVG and PDF",
+    "Brand colours and background remover"
+   ]
+  },
+  {
+   "name": "Epidemic Sound",
+   "category": "Design & Creative",
+   "price": 599,
+   "badge": "🆕 New",
+   "letter": "E",
+   "color1": "#14b8a6",
+   "color2": "#0f3d38",
+   "image": "",
+   "plans": [
+    {
+     "label": "1 Month",
+     "price": 599
+    }
+   ],
+   "about_bn": "Epidemic Sound কনটেন্ট ক্রিয়েটরদের জন্য মিউজিক ও সাউন্ড ইফেক্টের লাইব্রেরি।",
+   "points_bn": [
+    "মিউজিক ও সাউন্ড ইফেক্টের বিশাল লাইব্রেরি",
+    "YouTube, Reels ও ভিডিও প্রজেক্টের জন্য",
+    "লাইসেন্সের শর্ত প্রযোজ্য — প্ল্যান অনুযায়ী অধিকার দেখে নিন"
+   ],
+   "about_en": "Epidemic Sound is a music and sound-effects library for content creators.",
+   "points_en": [
+    "Large library of music and sound effects",
+    "Made for YouTube, Reels and video projects",
+    "Licence terms apply — check usage rights for your plan"
+   ]
+  }
+ ]
+}
